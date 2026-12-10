@@ -1,0 +1,48 @@
+:root{--bg:#f4eee2;--card:#fffdf8;--tx:#17110d;--mut:#6d6258;--ac:#d7261e;--sun:#f5b301;--bd:#e2d8c6;--hd:#0f0b09}
+@media (prefers-color-scheme:dark){:root{--bg:#0e0b09;--card:#1a1512;--tx:#f3ece2;--mut:#a89d92;--ac:#ff4b3e;--sun:#ffc21a;--bd:#332b25;--hd:#000}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 Georgia,'Times New Roman',serif}
+header{background:#000;color:#fff;border-bottom:5px solid var(--ac)}
+.logo{display:inline-flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:44px;height:44px;flex:none}
+.logo span{font:900 clamp(1.5rem,6vw,2.1rem)/1 Impact,'Arial Black',sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--sun);background:linear-gradient(90deg,var(--sun),var(--ac));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.cab{display:block;line-height:0}
+.cab img{display:block;width:100%;max-width:1100px;height:auto;margin:0 auto}
+header p{margin:0;padding:9px 16px 11px;text-align:center;font:.78rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;opacity:.85}
+main{max-width:960px;margin:0 auto;padding:26px 16px 40px}
+h2.sec{font:900 .9rem Impact,'Arial Black',sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--ac);margin:0 0 16px;padding-left:10px;border-left:5px solid var(--sun)}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.card{background:var(--card);border:1px solid var(--bd);border-bottom:4px solid var(--ac);border-radius:6px;overflow:hidden;display:flex;flex-direction:column;transition:transform .15s}
+.card:hover{transform:translateY(-3px)}
+.img{height:130px;display:flex;align-items:flex-end;padding:10px;font-size:2.4rem}
+.body{padding:14px 16px 16px;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;align-self:flex-start;background:var(--sun);color:#17110d;font:800 .68rem system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;padding:2px 7px;border-radius:3px}
+.card h3{margin:8px 0 6px;font:700 1.15rem/1.25 Georgia,serif}
+.card p{margin:0 0 12px;color:var(--mut);font-size:.95rem}
+.meta{font:.78rem system-ui,sans-serif;color:var(--mut)}
+.more{margin-top:auto;display:inline-block;align-self:flex-start;background:var(--ac);color:#fff;text-decoration:none;font:800 .8rem system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;padding:9px 15px;border-radius:4px}
+.more:hover{background:var(--sun);color:#17110d}
+article{max-width:700px;margin:0 auto}
+article .img{height:200px;border-radius:6px;margin-bottom:10px}
+article h1{font:900 clamp(1.8rem,6vw,2.6rem)/1.1 Impact,'Arial Black',sans-serif;text-transform:uppercase;margin:12px 0}
+article p{font-size:1.05rem}
+.back{display:inline-block;margin-bottom:14px;color:var(--ac);text-decoration:none;font:800 .85rem system-ui,sans-serif;text-transform:uppercase;letter-spacing:.05em}
+.rel{margin-top:32px;padding-top:18px;border-top:3px solid var(--sun)}
+.rel a{display:block;color:var(--tx);padding:6px 0;text-decoration:none;font-weight:700}
+.rel a:hover{color:var(--ac)}
+footer{text-align:center;color:var(--mut);font:.8rem system-ui,sans-serif;padding:22px;border-top:1px solid var(--bd)}
+.sub{font:900 1.35rem/1.15 Impact,'Arial Black',sans-serif;text-transform:uppercase;letter-spacing:.03em;color:var(--ac);margin:30px 0 8px;padding-left:10px;border-left:5px solid var(--sun)}
+.hero{display:block;width:auto;max-width:100%;height:auto;max-height:640px;margin:0 auto 14px;border-radius:6px}
+article figure{margin:20px 0;text-align:center}
+article figure img{max-width:100%;max-height:520px;height:auto;border-radius:6px}
+article p a{color:var(--ac);font-weight:700}
+
+.radio{padding:14px 16px 6px;text-align:center}
+.radio a{display:inline-flex;align-items:center;justify-content:center;gap:10px;max-width:100%;background:var(--sun);color:#17110d;text-decoration:none;font:900 clamp(.95rem,4.3vw,1.15rem)/1.2 system-ui,sans-serif;padding:13px 26px;border-radius:999px;border:3px solid #fff;animation:pulso 2s infinite}
+.radio a:hover{background:#fff}
+@keyframes pulso{0%{box-shadow:0 0 0 0 rgba(255,194,26,.75)}70%{box-shadow:0 0 0 14px rgba(255,194,26,0)}100%{box-shadow:0 0 0 0 rgba(255,194,26,0)}}
+@media (prefers-reduced-motion:reduce){.radio a{animation:none}}
+
+.ico{width:1.2em;height:1.2em;vertical-align:-.25em;margin-right:.4em;border-radius:5px}
+.video{position:relative;aspect-ratio:16/9;margin:22px 0;border-radius:6px;overflow:hidden;background:#000}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
