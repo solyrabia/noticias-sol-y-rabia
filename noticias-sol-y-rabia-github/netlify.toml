@@ -1,0 +1,9 @@
+[build]
+  command = "python3 generar.py"
+  publish = "salida"
+
+# Las fotos se guardan en el navegador 30 días: así se gasta menos ancho de banda
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
